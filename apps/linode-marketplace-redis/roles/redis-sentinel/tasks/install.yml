@@ -2,7 +2,7 @@
 # roles/redis-sentinel/tasks/install.yml
 - name: Importing signing key for repo
   apt_key:
-    url: https://packages.redis.io/gpg
+    url: https://packages.redis.io/keys/deb
     state: present
 
 - name: Adding redis repository
